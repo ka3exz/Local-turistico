@@ -43,6 +43,14 @@ p{
   margin-bottom: 20px;
 }
 
+#segunda-img{
+  margin-top: 48px;
+}
+
+#terceira-img{
+  margin-top: 48px;
+}
+
 h1{
   font-size: 36px;
   font-weight: bold;
@@ -80,9 +88,27 @@ h3{
   font-weight: bold
 }
 
+ul{
+  margin: 0px;
+  padding: 0px 0px 0px 25px;
+
+}
+
 #listas{
   margin: 0px 0px 40px;
-  padding: 0px 0px 0px 25px;
+ 
+}
+
+#casais{
+  color: #591B98;
+}
+
+#familias{
+  color: #E5245E;
+}
+
+#orcamento{
+  color: #E95E10;
 }
 
 #rodape{
