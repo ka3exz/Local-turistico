@@ -4,7 +4,7 @@ body{
 
 #page{
   width:1120px;
-  height: 3500px;
+  height: 3100px;
   background-color: #F5F4F0;
   margin: 80px auto 80px;
   padding: 88px 80px 137px 80px;
@@ -125,4 +125,11 @@ ul li::marker {
 
 hr{
   margin: 0px;
+}
+
+#final{
+  text-align: center;
+  margin-top: 65px;
+  vertical-align: middle;
+  font-family: "Alice", serif;
 }
