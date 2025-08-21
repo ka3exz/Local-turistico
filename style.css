@@ -5,7 +5,7 @@ body{
 #page{
   width:1120px;
   height: 3500px;
-  background-color: #ffff;
+  background-color: #F5F4F0;
   margin: 80px auto 80px;
   padding: 88px 80px 137px 80px;
    font-family: "Open Sans", sans-serif;
@@ -85,18 +85,25 @@ h3{
 }
 
 .p-negrito{
-  font-weight: bold
+  font-weight: bold;
 }
 
 ul{
   margin: 0px;
   padding: 0px 0px 0px 25px;
-
+  font-weight: bold;
+}
+ul li::marker {
+  color: #333333;
 }
 
 #listas{
   margin: 0px 0px 40px;
  
+}
+
+.historia{
+  color: #0C51A7;
 }
 
 #casais{
@@ -113,6 +120,7 @@ ul{
 
 #rodape{
   margin-top: 40px;
+  text-align: center;
 }
 
 hr{
